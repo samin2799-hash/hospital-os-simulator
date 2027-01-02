@@ -19,7 +19,7 @@ or simply `make` (needs make). Useful menu options: 9 = Banker's demo (OFF vs ON
 | File | Module | Owner |
 |---|---|---|
 | `src/scheduler.cpp/.h` | Scheduler Module + Queue Manager (all 6 algorithms, preemption, ready queue) | Muhammad Sami |
-| `src/banker.cpp/.h` | Resource Manager + Banker's Algorithm (safety + request algorithm) | Zaheer Jafar |
+| `src/banker.cpp/.h`,| Resource Manager + Banker's Algorithm (safety + request algorithm) | Zaheer Jafar |
 | `src/generator.cpp/.h`, `src/main.cpp` | Patient Generator, input, console menu | Usman Ahmad |
 | `src/display.cpp/.h` | Statistics and Display (metrics, Gantt chart, comparison table) | [4th member] |
 
