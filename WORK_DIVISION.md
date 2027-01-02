@@ -6,9 +6,8 @@ Everyone edits ONLY their own files (no merge conflicts).
 | # | Member | Files | Part of the OS project |
 |---|---|---|---|
 | 1 | Muhammad Sami | `src/scheduler.cpp`, `src/scheduler.h` | CPU scheduling |
-| 2 | Zaheer Jafar | `src/banker.cpp`, `src/banker.h` | Resource allocation + Banker's Algorithm |
+| 2 | Zaheer Jafar | `src/banker.cpp`, `src/banker.h`,`src/display.cpp`, `src/display.h` | Resource allocation + Banker's Algorithm , Statistics, Gantt chart, comparison, testing, report/slides |
 | 3 | Usman Ahmad | `src/generator.cpp`, `src/generator.h`, `src/main.cpp` | Patient generator, queue input, console menu |
-| 4 | [4th member] | `src/display.cpp`, `src/display.h` | Statistics, Gantt chart, comparison, testing, report/slides |
 | all | everybody | `src/common.h`, `src/common.cpp` | Shared structs (Patient, Config, Result) - read by all |
 
 ## What each member must be able to explain (viva)
